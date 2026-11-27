@@ -1,62 +1,102 @@
 [
- {
-  "id": "sodic-1",
-  "brand_id": "sodic",
-  "img": "assets/creatives/sodic-1.b64.txt",
-  "type": "ad",
-  "occasion": "offer",
-  "tier": "curated",
-  "date": "2026-11",
-  "source_url": "https://www.facebook.com/ads/library/?id=1094997946292381"
- },
- {
-  "id": "sodic-2",
-  "brand_id": "sodic",
-  "img": "assets/creatives/sodic-2.b64.txt",
-  "type": "ad",
-  "occasion": "opening",
-  "tier": "curated",
-  "date": "2026-11",
-  "source_url": "https://www.facebook.com/ads/library/?id=946228078050033"
- },
- {
-  "id": "sodic-3",
-  "brand_id": "sodic",
-  "img": "assets/creatives/sodic-3.b64.txt",
-  "type": "video",
-  "occasion": "none",
-  "tier": "all",
-  "date": "2026-11",
-  "source_url": "https://www.facebook.com/ads/library/?id=1305805588367609"
- },
- {
-  "id": "sodic-4",
-  "brand_id": "sodic",
-  "img": "assets/creatives/sodic-4.b64.txt",
-  "type": "ad",
-  "occasion": "offer",
-  "tier": "curated",
-  "date": "2026-11",
-  "source_url": "https://www.facebook.com/ads/library/?id=1080298247869272"
- },
- {
-  "id": "sodic-5",
-  "brand_id": "sodic",
-  "img": "assets/creatives/sodic-5.b64.txt",
-  "type": "ad",
-  "occasion": "offer",
-  "tier": "curated",
-  "date": "2026-11",
-  "source_url": "https://www.facebook.com/ads/library/?id=1849694352860533"
- },
- {
-  "id": "sodic-6",
-  "brand_id": "sodic",
-  "img": "assets/creatives/sodic-6.b64.txt",
-  "type": "video",
-  "occasion": "offer",
-  "tier": "all",
-  "date": "2026-11",
-  "source_url": "https://www.facebook.com/ads/library/?id=1800007154540442"
- }
+  {
+    "id": "sodic-1",
+    "brand_id": "sodic",
+    "img": "assets/creatives/sodic-1.b64.txt",
+    "type": "ad",
+    "occasion": "offer",
+    "tier": "curated",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1094997946292381"
+  },
+  {
+    "id": "sodic-2",
+    "brand_id": "sodic",
+    "img": "assets/creatives/sodic-2.b64.txt",
+    "type": "ad",
+    "occasion": "opening",
+    "tier": "curated",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=946228078050033"
+  },
+  {
+    "id": "sodic-3",
+    "brand_id": "sodic",
+    "img": "assets/creatives/sodic-3.b64.txt",
+    "type": "video",
+    "occasion": "none",
+    "tier": "all",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1305805588367609"
+  },
+  {
+    "id": "sodic-4",
+    "brand_id": "sodic",
+    "img": "assets/creatives/sodic-4.b64.txt",
+    "type": "ad",
+    "occasion": "offer",
+    "tier": "curated",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1080298247869272"
+  },
+  {
+    "id": "sodic-5",
+    "brand_id": "sodic",
+    "img": "assets/creatives/sodic-5.b64.txt",
+    "type": "ad",
+    "occasion": "offer",
+    "tier": "curated",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1849694352860533"
+  },
+  {
+    "id": "sodic-6",
+    "brand_id": "sodic",
+    "img": "assets/creatives/sodic-6.b64.txt",
+    "type": "video",
+    "occasion": "offer",
+    "tier": "all",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1800007154540442"
+  },
+  {
+    "id": "emaarmisr-1",
+    "brand_id": "emaarmisr",
+    "img": "assets/creatives/emaarmisr-1.b64.txt",
+    "type": "video",
+    "occasion": "offer",
+    "tier": "curated",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=885400431303610"
+  },
+  {
+    "id": "emaarmisr-2",
+    "brand_id": "emaarmisr",
+    "img": "assets/creatives/emaarmisr-2.b64.txt",
+    "type": "video",
+    "occasion": "launch",
+    "tier": "all",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1805366983910502"
+  },
+  {
+    "id": "emaarmisr-3",
+    "brand_id": "emaarmisr",
+    "img": "assets/creatives/emaarmisr-3.b64.txt",
+    "type": "video",
+    "occasion": "offer",
+    "tier": "curated",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=2158763614847539"
+  },
+  {
+    "id": "emaarmisr-4",
+    "brand_id": "emaarmisr",
+    "img": "assets/creatives/emaarmisr-4.b64.txt",
+    "type": "video",
+    "occasion": "offer",
+    "tier": "all",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1482405527163770"
+  }
 ]
