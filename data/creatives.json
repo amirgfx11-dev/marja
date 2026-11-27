@@ -178,5 +178,45 @@
     "tier": "all",
     "date": "2026-11",
     "source_url": "https://www.facebook.com/ads/library/?id=2282429545653723"
+  },
+  {
+    "id": "magrabi-1",
+    "brand_id": "magrabi",
+    "img": "assets/creatives/magrabi-1.b64.txt",
+    "type": "ad",
+    "occasion": "offer",
+    "tier": "curated",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=2495308360957966"
+  },
+  {
+    "id": "magrabi-2",
+    "brand_id": "magrabi",
+    "img": "assets/creatives/magrabi-2.b64.txt",
+    "type": "video",
+    "occasion": "daily",
+    "tier": "all",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=2140522753410873"
+  },
+  {
+    "id": "magrabi-3",
+    "brand_id": "magrabi",
+    "img": "assets/creatives/magrabi-3.b64.txt",
+    "type": "video",
+    "occasion": "daily",
+    "tier": "all",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1664408935217509"
+  },
+  {
+    "id": "magrabi-4",
+    "brand_id": "magrabi",
+    "img": "assets/creatives/magrabi-4.b64.txt",
+    "type": "video",
+    "occasion": "daily",
+    "tier": "all",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1038880129224658"
   }
 ]
