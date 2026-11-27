@@ -9,6 +9,8 @@ const L = {
 };
 const FREE_DAILY = 3;
 const state = {brands:[],creatives:[],collections:[],f:{market:'all',category:'all',type:'all',occasion:'all',tier:'curated',grade:'all'}};
+/* media mode: 'hosted' shows in-repo creative copies; 'link' shows metadata + source link only (no republished images) */
+const MEDIA_MODE = 'hosted';
 const $ = s => document.querySelector(s);
 const app = $('#app');
 
@@ -46,6 +48,7 @@ const marketName = m => L.markets[m]||m;
 const catName = c => L.categories[c]||c;
 const typeName = t => L.types[t]||t;
 const occName = o => L.occasions[o]||o;
+const srcName = u => (u||'').includes('facebook.com')?'ميتا Ad Library':(u||'').includes('tiktok')?'TikTok Creative Center':(u||'').includes('google')?'Google Ads Transparency':'المصدر';
 
 /* ── free-tier gate ── */
 function gateKey(){const d=new Date();return 'marja_visits_'+d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();}
@@ -110,10 +113,13 @@ function applyFilters(list){
 function creativeCard(c){
   const b=brandById(c.brand_id);
   return `<div class="creative-card" data-cid="${c.id}">
-    <div class="creative-thumb"><img loading="lazy" data-b64="${c.img}" src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 4 5%27%3E%3Crect width=%274%27 height=%275%27 fill=%27%23E9E4D8%27/%3E%3C/svg%3E" alt="${b?b.name_ar:''}">
+    <div class="creative-thumb">${MEDIA_MODE==='hosted'
+      ? `<img loading="lazy" data-b64="${c.img}" src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 4 5%27%3E%3Crect width=%274%27 height=%275%27 fill=%27%23E9E4D8%27/%3E%3C/svg%3E" alt="${b?b.name_ar:''}">`
+      : `<a class="thumb-link" href="${c.source_url}" target="_blank" rel="noopener">شاهد الإعلان على المصدر ↗</a>`}
       ${c.tier==='curated'?'<span class="tier-badge">منتقى ✦</span>':''}</div>
     <div class="creative-body">
       <div class="creative-brand">${b?b.name_ar:''}</div>
+      <div class="creative-src">المصدر: ${srcName(c.source_url)} · الحقوق لأصحابها</div>
       <div class="creative-tags">
         <span class="tag">${marketName(b?b.market:'')}</span>
         <span class="tag">${typeName(c.type)}</span>
