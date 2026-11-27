@@ -18,7 +18,7 @@ async function boot(){
     fetch('data/creatives.json').then(r=>r.json()),
     fetch('data/collections.json').then(r=>r.json())
   ]);
-  state.brands=brands; state.creatives=creatives; state.collections=collections;
+  state.brands=brands; state.creatives=creatives.filter(c=>c.status!=='archived'); state.archived=creatives.filter(c=>c.status==='archived'); state.collections=collections;
   window.addEventListener('hashchange',route);
   route();
   bindChrome();
