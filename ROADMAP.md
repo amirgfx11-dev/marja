@@ -23,3 +23,11 @@ Every brand in the directory is refreshed on a weekly cadence.
 - Archive view UI (stopped campaigns per brand).
 - Spend/impression signals where platforms publish them (EU-only data, not available for KSA/EG — documented limitation).
 - More markets (UAE, Kuwait).
+
+## Architecture switch: embed/link-from-source (prepared, one-line flip)
+Pending the legal check on republishing Ad Library creatives, the frontend now carries a `MEDIA_MODE` flag in `app.js`:
+
+- `hosted` (current default): cards render the in-repo creative copies.
+- `link`: cards render metadata + a "view at source" link (`source_url` on each creative) and no republished image. Every card also shows source attribution (platform + "rights belong to their owners") in both modes.
+
+If the legal answer disallows hosted copies, the switch is: set `MEDIA_MODE = 'link'`, remove `assets/creatives/*.b64.txt` from the repo, keep `data/creatives.json` as the metadata+links index (no content deletion from the dataset). Takedown process per brand: remove the entry from `data/creatives.json` (single edit, effective on next deploy) — document contact: takedown email on the site footer (TODO v1.5).
