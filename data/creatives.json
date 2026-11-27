@@ -138,5 +138,45 @@
     "tier": "all",
     "date": "2026-11",
     "source_url": "https://www.facebook.com/ads/library/?id=2553152705207244"
+  },
+  {
+    "id": "roshn-1",
+    "brand_id": "roshn",
+    "img": "assets/creatives/roshn-1.b64.txt",
+    "type": "ad",
+    "occasion": "offer",
+    "tier": "all",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1602957807825317"
+  },
+  {
+    "id": "roshn-2",
+    "brand_id": "roshn",
+    "img": "assets/creatives/roshn-2.b64.txt",
+    "type": "video",
+    "occasion": "daily",
+    "tier": "curated",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1676859447215291"
+  },
+  {
+    "id": "roshn-3",
+    "brand_id": "roshn",
+    "img": "assets/creatives/roshn-3.b64.txt",
+    "type": "ad",
+    "occasion": "offer",
+    "tier": "curated",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=3255999581277313"
+  },
+  {
+    "id": "roshn-4",
+    "brand_id": "roshn",
+    "img": "assets/creatives/roshn-4.b64.txt",
+    "type": "ad",
+    "occasion": "offer",
+    "tier": "all",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=2282429545653723"
   }
 ]
