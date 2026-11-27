@@ -98,5 +98,45 @@
     "tier": "all",
     "date": "2026-11",
     "source_url": "https://www.facebook.com/ads/library/?id=1482405527163770"
+  },
+  {
+    "id": "palmhills-1",
+    "brand_id": "palmhills",
+    "img": "assets/creatives/palmhills-1.b64.txt",
+    "type": "ad",
+    "occasion": "offer",
+    "tier": "all",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1138230755371952"
+  },
+  {
+    "id": "palmhills-2",
+    "brand_id": "palmhills",
+    "img": "assets/creatives/palmhills-2.b64.txt",
+    "type": "ad",
+    "occasion": "offer",
+    "tier": "curated",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1807615283787991"
+  },
+  {
+    "id": "palmhills-3",
+    "brand_id": "palmhills",
+    "img": "assets/creatives/palmhills-3.b64.txt",
+    "type": "ad",
+    "occasion": "offer",
+    "tier": "curated",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1530602165558072"
+  },
+  {
+    "id": "palmhills-4",
+    "brand_id": "palmhills",
+    "img": "assets/creatives/palmhills-4.b64.txt",
+    "type": "video",
+    "occasion": "daily",
+    "tier": "all",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=2553152705207244"
   }
 ]
