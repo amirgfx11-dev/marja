@@ -23,6 +23,24 @@ async function boot(){
   route();
   bindChrome();
 }
+
+/* ── b64 image pipeline (binaries live as base64 text in the repo) ── */
+const imgCache = {};
+async function b64ToURL(path){
+  if(imgCache[path]) return imgCache[path];
+  const txt = await fetch(path).then(r=>r.text());
+  const bin = atob(txt.trim());
+  const bytes = new Uint8Array(bin.length);
+  for(let i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
+  const url = URL.createObjectURL(new Blob([bytes],{type:'image/jpeg'}));
+  imgCache[path]=url; return url;
+}
+function hydrate(scope){
+  (scope||document).querySelectorAll('img[data-b64]').forEach(img=>{
+    b64ToURL(img.dataset.b64).then(u=>{img.src=u;});
+  });
+}
+
 const brandById = id => state.brands.find(b=>b.id===id);
 const marketName = m => L.markets[m]||m;
 const catName = c => L.categories[c]||c;
@@ -92,7 +110,7 @@ function applyFilters(list){
 function creativeCard(c){
   const b=brandById(c.brand_id);
   return `<div class="creative-card" data-cid="${c.id}">
-    <div class="creative-thumb"><img loading="lazy" src="${c.img}" alt="${b?b.name_ar:''}">
+    <div class="creative-thumb"><img loading="lazy" data-b64="${c.img}" src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 4 5%27%3E%3Crect width=%274%27 height=%275%27 fill=%27%23E9E4D8%27/%3E%3C/svg%3E" alt="${b?b.name_ar:''}">
       ${c.tier==='curated'?'<span class="tier-badge">منتقى ✦</span>':''}</div>
     <div class="creative-body">
       <div class="creative-brand">${b?b.name_ar:''}</div>
@@ -111,7 +129,7 @@ function bindCreativeCards(){
 }
 function openLightbox(c){
   const b=brandById(c.brand_id);
-  $('#lightboxImg').src=c.img;
+  $('#lightboxImg').src=''; b64ToURL(c.img).then(u=>{$('#lightboxImg').src=u;});
   $('#lightboxMeta').innerHTML=`<b>${b?b.name_ar:''}</b> — ${marketName(b?b.market:'')} · ${catName(b?b.category:'')}<br>
     النوع: ${typeName(c.type)} · المناسبة: ${occName(c.occasion||'none')} · المستوى: ${c.tier==='curated'?'منتقى ✦':'عادي'}<br>
     ${c.source_url?`<a class="plink" href="${c.source_url}" target="_blank" rel="noopener">المصدر ↗</a>`:''}
@@ -143,7 +161,7 @@ function renderHome(keepScroll){
     list.length? list.map(creativeCard).join('')
     : `<div class="empty"><b>الرصد بدأ للتو</b>جاري ملء ${state.f.tier==='curated'?'المنتقى':'الأرشيف'} في هذا القسم — جرّب مستوى «كل حاجة» أو فئة تانية.</div>`
   }</div>`;
-  bindFilters(); bindCreativeCards();
+  bindFilters(); bindCreativeCards(); hydrate(app);
   if(keepScroll) window.scrollTo({top:window.scrollY});
 }
 
@@ -197,7 +215,7 @@ function renderBrand(id){
   <div class="section-head"><h2>الأعمال المرصودة</h2><span class="count">${list.length} عمل</span></div>
   <div class="grid">${list.length?list.map(creativeCard).join(''):
     `<div class="empty"><b>قيد الرصد</b>بنجهز أعمال ${b.name_ar} حاليا — تفحص يدوي بعين الكيوريتر، مش سكرابينج عشوائي.</div>`}</div>`;
-  bindCreativeCards();
+  bindCreativeCards(); hydrate(app);
 }
 
 function renderCollections(){
@@ -220,7 +238,7 @@ function renderCollection(id){
   <div class="section-head"><h2>${c.title}</h2><span class="count">${list.length} عمل</span></div>
   <div class="grid">${list.length?list.map(creativeCard).join(''):
     `<div class="empty"><b>قريبا</b>المجموعة دي بتتملي مع أول رصد كامل.</div>`}</div>`;
-  bindCreativeCards();
+  bindCreativeCards(); hydrate(app);
 }
 
 /* ── chrome ── */
