@@ -1,13 +1,15 @@
 [
- {
-  "id": "week1",
-  "title": "مختارات الأسبوع الأول",
-  "desc": "أقوى ما رصدناه هذا الأسبوع من السعودية ومصر.",
-  "creative_ids": [
-   "sodic-1",
-   "sodic-2",
-   "sodic-4",
-   "sodic-5"
-  ]
- }
+  {
+    "id": "week1",
+    "title": "مختارات الأسبوع الأول",
+    "desc": "أقوى ما رصدناه هذا الأسبوع من السعودية ومصر.",
+    "creative_ids": [
+      "sodic-1",
+      "sodic-2",
+      "sodic-4",
+      "sodic-5",
+      "emaarmisr-1",
+      "emaarmisr-3"
+    ]
+  }
 ]
