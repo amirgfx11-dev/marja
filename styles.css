@@ -142,3 +142,8 @@ main{flex:1;width:100%;max-width:1280px;margin:0 auto;padding:0 22px 70px}
   .filterbar{top:61px}
   .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
 }
+
+/* source attribution + link-mode */
+.creative-src{font-size:.72rem;color:#8A8577;margin-top:.15rem}
+.creative-thumb .thumb-link{display:flex;align-items:center;justify-content:center;height:100%;min-height:180px;background:#F1EDE3;color:#6B6656;text-decoration:none;font-weight:600}
+.creative-thumb .thumb-link:hover{background:#E9E4D8}
