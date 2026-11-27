@@ -218,5 +218,45 @@
     "tier": "all",
     "date": "2026-11",
     "source_url": "https://www.facebook.com/ads/library/?id=1038880129224658"
+  },
+  {
+    "id": "herfy-1",
+    "brand_id": "herfy",
+    "img": "assets/creatives/herfy-1.b64.txt",
+    "type": "video",
+    "occasion": "offer",
+    "tier": "all",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1798022954758850"
+  },
+  {
+    "id": "herfy-2",
+    "brand_id": "herfy",
+    "img": "assets/creatives/herfy-2.b64.txt",
+    "type": "ad",
+    "occasion": "offer",
+    "tier": "curated",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1173805562267100"
+  },
+  {
+    "id": "herfy-3",
+    "brand_id": "herfy",
+    "img": "assets/creatives/herfy-3.b64.txt",
+    "type": "ad",
+    "occasion": "offer",
+    "tier": "curated",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1016400530790742"
+  },
+  {
+    "id": "herfy-4",
+    "brand_id": "herfy",
+    "img": "assets/creatives/herfy-4.b64.txt",
+    "type": "ad",
+    "occasion": "daily",
+    "tier": "all",
+    "date": "2026-11",
+    "source_url": "https://www.facebook.com/ads/library/?id=1830102534860177"
   }
 ]
